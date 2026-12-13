@@ -1,0 +1,7 @@
+Modèle,Accuracy,Précision,Recall,F1,AUC-ROC
+XGBoost (réglé),0.736,0.502,0.805,0.618,0.841
+Random Forest,0.738,0.504,0.805,0.62,0.839
+XGBoost,0.728,0.493,0.797,0.609,0.837
+Régression logistique,0.726,0.49,0.794,0.606,0.835
+Rég. logistique + SMOTE,0.746,0.515,0.738,0.607,0.827
+Arbre de décision,0.719,0.483,0.816,0.607,0.812
